@@ -1,0 +1,15 @@
+experiment,setting,val_loss,val_acc,val_precision,val_recall,val_f1
+learning rate,lr=0.1,0.4576,0.8078,0.7798,1.0,0.8762
+learning rate,lr=0.01,0.1226,0.9384,0.9356,0.9768,0.9557
+learning rate,lr=0.001,0.123,0.9381,0.9409,0.97,0.9552
+architecture,"hidden=(32,)",0.1395,0.9354,0.9242,0.9858,0.954
+architecture,"hidden=(64,)",0.1322,0.9371,0.9251,0.9875,0.9553
+architecture,"hidden=(64, 32)",0.123,0.9381,0.9409,0.97,0.9552
+architecture,"hidden=(128, 64)",0.1226,0.9383,0.9393,0.9721,0.9554
+architecture,"hidden=(128, 64, 32)",0.1206,0.9404,0.9317,0.9846,0.9574
+activation,ReLU,0.123,0.9381,0.9409,0.97,0.9552
+activation,Tanh,0.1274,0.9374,0.931,0.9807,0.9552
+activation,Sigmoid,0.1439,0.9349,0.9263,0.9825,0.9536
+epochs,epochs=10,0.1284,0.9379,,,
+epochs,epochs=30,0.1226,0.9382,,,
+epochs,epochs=50,0.1205,0.9421,,,
